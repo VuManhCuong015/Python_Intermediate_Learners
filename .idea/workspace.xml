@@ -1,44 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="d1b858d0-5171-4916-a356-7956f5ff34d4" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/Python_Intermediate_Learners.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/03-Python-Essentials-Basics/01-Data-Types-Variables(1).py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/03-Python-Essentials-Basics/02-Data-Types-Variables(2)DataTypes.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/03-Python-Essentials-Basics/03-Data-Types-Variables(3)Numbers.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/03-Python-Essentials-Basics/04-Data-Types-Variables(4)Boolean.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/03-Python-Essentials-Basics/05-Logic-Bit-Operators(1)-Arithmetic.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/03-Python-Essentials-Basics/06-Logic-Bit-Operators(2)-Bitwise.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/03-Python-Essentials-Basics/07-Control-Flow-Conditional-Blocks.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/03-Python-Essentials-Basics/08-Control-Flow-Loops(1)-White-Loops.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/03-Python-Essentials-Basics/09-Control-Flow-Loops(2)-For-Loops.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/03-Python-Essentials-Basics/10-Collections(1)-Lists.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/03-Python-Essentials-Basics/11-Collections(2)-Tuples.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/03-Python-Essentials-Basics/12-Collections(3)-Sets.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/03-Python-Essentials-Basics/13-Collections(4)-Dictionaries.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/03-Python-Essentials-Basics/14-Functions-(Part1).py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/03-Python-Essentials-Basics/15-Functions-(Part2).py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/04-Module-Package-PIP/01-Python-Modules-(Part1).py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/04-Module-Package-PIP/01-Python-Modules-(part2).py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/04-Module-Package-PIP/Home.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/04-Module-Package-PIP/Home2.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/05-Python-Strings-List-Methods/01-Python-Strings.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/05-Python-Strings-List-Methods/02-Python-Slicing-Strings.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/05-Python-Strings-List-Methods/03-Python-Modify-Strings.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/05-Python-Strings-List-Methods/04-Python-String-Concatention.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/05-Python-Strings-List-Methods/05-Python-Format-Strings.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/05-Python-Strings-List-Methods/06-Python-Escape-Characters.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/05-Python-Strings-List-Methods/07-Python-String-Methods.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/06-Object-Oriented-Programming(OOP)/01-OOP-Concepts-Python.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/06-Object-Oriented-Programming(OOP)/02-Python-Classes.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/07-Exceptions(PCEP-PCAP)/01-Python-Exceptions-Introductions.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/07-Exceptions(PCEP-PCAP)/02-Exceptions....py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/07-Exceptions(PCEP-PCAP)/03-Python-Exceptions-(Part1).py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
+    <list default="true" id="d1b858d0-5171-4916-a356-7956f5ff34d4" name="Changes" comment="commit">
+      <change afterPath="$PROJECT_DIR$/07-Exceptions(PCEP-PCAP)/04-Python-Exceptions-(Part2).py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/07-Exceptions(PCEP-PCAP)/05-Generic-Exceptions-Built-in-Exceptions-(Part 1).py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/07-Exceptions(PCEP-PCAP)/06-Generic-Exceptions-Bulit-In-Exceptions-(Part2).py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/07-Exceptions(PCEP-PCAP)/07-Built-in Exceptions.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/07-Exceptions(PCEP-PCAP)/08-Single-except-Multiple-except-Statements.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/07-Exceptions(PCEP-PCAP)/09-Exceptions-Hierarchy-For-Multiple-Except-Statements.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/07-Exceptions(PCEP-PCAP)/10-Exceptions-Hierarchy-For-Multiple-Except-Statements.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/08-Miscellaneous/01-Iterators-(Part-1).py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/08-Miscellaneous/02-Iterators-(Part2).py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/06-Object-Oriented-Programming(OOP)/01-OOP-Concepts-Python.py" beforeDir="false" afterPath="$PROJECT_DIR$/06-Object-Oriented-Programming(OOP)/01-OOP-Concepts-Python.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/06-Object-Oriented-Programming(OOP)/02-Python-Classes.py" beforeDir="false" afterPath="$PROJECT_DIR$/06-Object-Oriented-Programming(OOP)/02-Python-Classes.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -55,6 +30,18 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "VuManhCuong015"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/VuManhCuong015/Python_Intermediate_Learners.git",
+    "accountId": "e3e7c4ed-e940-4513-9ecb-3645e3ab7627"
+  }
+}]]></component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 7,
   &quot;fromUser&quot;: false
@@ -151,12 +138,25 @@
       <updated>1780277904791</updated>
       <workItem from="1780277905867" duration="2691000" />
       <workItem from="1780368252294" duration="5996000" />
-      <workItem from="1780538832050" duration="8257000" />
+      <workItem from="1780538832050" duration="16405000" />
     </task>
+    <task id="LOCAL-00001" summary="commit">
+      <option name="closed" value="true" />
+      <created>1780547356538</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1780547356538</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="commit" />
+    <option name="LAST_COMMIT_MESSAGE" value="commit" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
